@@ -1,0 +1,9 @@
+/Users/craigjohnson/projects/egui_audio/target/release/build/accesskit_winit/10694f023246b346/out/accesskit_winit-10694f023246b346.d: /Users/craigjohnson/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/accesskit_winit-0.27.0/src/lib.rs /Users/craigjohnson/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/accesskit_winit-0.27.0/src/platform_impl/mod.rs /Users/craigjohnson/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/accesskit_winit-0.27.0/src/platform_impl/macos.rs
+
+/Users/craigjohnson/projects/egui_audio/target/release/build/accesskit_winit/10694f023246b346/out/libaccesskit_winit-10694f023246b346.rlib: /Users/craigjohnson/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/accesskit_winit-0.27.0/src/lib.rs /Users/craigjohnson/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/accesskit_winit-0.27.0/src/platform_impl/mod.rs /Users/craigjohnson/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/accesskit_winit-0.27.0/src/platform_impl/macos.rs
+
+/Users/craigjohnson/projects/egui_audio/target/release/build/accesskit_winit/10694f023246b346/out/libaccesskit_winit-10694f023246b346.rmeta: /Users/craigjohnson/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/accesskit_winit-0.27.0/src/lib.rs /Users/craigjohnson/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/accesskit_winit-0.27.0/src/platform_impl/mod.rs /Users/craigjohnson/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/accesskit_winit-0.27.0/src/platform_impl/macos.rs
+
+/Users/craigjohnson/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/accesskit_winit-0.27.0/src/lib.rs:
+/Users/craigjohnson/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/accesskit_winit-0.27.0/src/platform_impl/mod.rs:
+/Users/craigjohnson/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/accesskit_winit-0.27.0/src/platform_impl/macos.rs:
